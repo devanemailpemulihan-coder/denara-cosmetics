@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin | Denara Cosmetics</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="loginadmin1.css">
+</head>
+<body>
+
+    <main class="login-card">
+        <div class="login-brand">
+            <h1>DENARA COSMETICS</h1>
+            <span>HALAMAN ADMIN</span>
+        </div>
+
+        <form id="loginForm">
+            <label class="field" for="loginPassword">
+                Kata Sandi Admin
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Masukkan kata sandi admin"
+                    required
+                    autofocus
+                    autocomplete="current-password"
+                >
+            </label>
+
+            <button type="submit" class="btn-primary">Masuk</button>
+
+            <p class="error-msg" id="loginError" role="alert"></p>
+        </form>
+    </main>
+
+    <script src="loginadmin1.js"></script>
+</body>
+</html>

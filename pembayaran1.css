@@ -1,0 +1,706 @@
+
+/* =====================================
+   NAVBAR DENARA COSMETICS
+   SAMA DENGAN BERANDA
+===================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 68px;
+    min-height: 68px;
+    padding: 10px 6%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee5da;
+    box-shadow: 0 3px 12px rgba(57, 39, 29, 0.08);
+}
+
+/* LOGO */
+.site-header .logo {
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.site-header .logo span {
+    font-size: 10px;
+    vertical-align: top;
+}
+
+.site-header .logo small {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+/* NAVIGASI */
+.site-header .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.site-header .main-nav a {
+    text-decoration: none;
+    color: #695342;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+    color: #a47755;
+}
+
+/* IKON NAVBAR */
+.site-header .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.site-header .nav-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #49372a;
+    text-decoration: none;
+}
+
+.site-header .nav-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.site-header .nav-icon:hover {
+    color: #a47755;
+}
+
+/* JUMLAH KERANJANG */
+.site-header .nav-icon b {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: #795b43;
+    color: white;
+    font-size: 8px;
+    min-width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* MENU TITIK TIGA */
+.site-header .overflow-wrapper {
+    position: relative;
+    z-index: 9999;
+    flex-shrink: 0;
+}
+
+.site-header .overflow-button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #49372a;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-header .overflow-button:hover {
+    background: #f2e9df;
+    border-radius: 50%;
+}
+
+.site-header .overflow-button svg {
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+.site-header .overflow-menu {
+    position: absolute;
+    z-index: 10001;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    padding: 8px;
+    box-sizing: border-box;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(57, 39, 29, 0.12);
+    display: none;
+}
+
+.site-header .overflow-menu.show {
+    display: block;
+}
+
+.site-header .overflow-menu a,
+.site-header .overflow-menu button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    text-align: left;
+    text-decoration: none;
+    color: #49372a;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.site-header .overflow-menu a:hover,
+.site-header .overflow-menu button:hover {
+    background: #f5eee6;
+}
+
+.site-header .overflow-menu button {
+    border-top: 1px solid #eee5da;
+    margin-top: 5px;
+    color: #a34c43;
+}
+
+/* =====================================
+   HALAMAN PEMBAYARAN
+===================================== */
+
+.payment-container {
+    width: min(650px, 92%);
+    margin: 55px auto 75px;
+}
+
+.payment-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #a87983;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.payment-heading h1 {
+    color: #49372c;
+    font: 38px Georgia, serif;
+    margin: 12px 0;
+}
+
+.payment-heading h1 i {
+    color: #a87983;
+    font-weight: 400;
+}
+
+.payment-heading p {
+    color: #89796d;
+    font-size: 13px;
+}
+
+/* KARTU PEMBAYARAN */
+.payment-card {
+    background: white;
+    border: 1px solid #eee5dc;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 28px rgba(70, 48, 32, 0.05);
+}
+
+.payment-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fbf2e4;
+    color: #986c39;
+    padding: 9px 14px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #c99b52;
+    border-radius: 50%;
+}
+
+.order-number {
+    color: #89796d;
+    font-size: 12px;
+    margin: 20px 0;
+}
+
+/* TOTAL TAGIHAN */
+.total-box {
+    background: #f5eee8;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 28px;
+}
+
+.total-box span {
+    color: #89796d;
+    font-size: 12px;
+}
+
+.total-box h2 {
+    color: #49372c;
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.payment-card h3 {
+    color: #49372c;
+    font: 21px Georgia, serif;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #89796d;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* PILIHAN BANK */
+.bank-options {
+    display: grid;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.bank-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #e8ddd3;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.bank-option:has(input:checked) {
+    border-color: #a87983;
+    background: #fcf6f3;
+}
+
+.bank-option input {
+    accent-color: #a87983;
+}
+
+.bank-option span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bank-option b {
+    color: #49372c;
+    font-size: 13px;
+}
+
+.bank-option small {
+    color: #89796d;
+    font-size: 11px;
+}
+
+/* PERINGATAN DEMO */
+.demo-warning {
+    color: #a16e45;
+    font-size: 10px;
+    line-height: 1.6;
+    background: #fff8ee;
+    padding: 12px;
+    border-radius: 7px;
+    margin: 15px 0 25px;
+}
+
+/* QRIS */
+.qris-payment {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+}
+
+/* UPLOAD BUKTI */
+.upload-section {
+    border-top: 1px solid #eee5dc;
+    padding-top: 25px;
+    margin-top: 25px;
+}
+
+.upload-box {
+    margin-top: 17px;
+    padding: 28px 15px;
+    border: 1px dashed #cbb5a6;
+    border-radius: 10px;
+    background: #fdfaf7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.upload-icon {
+    font-size: 28px;
+    color: #a87983;
+}
+
+.upload-box b {
+    color: #49372c;
+    font-size: 13px;
+}
+
+.upload-box small {
+    color: #998b80;
+    font-size: 10px;
+}
+
+#proofFile {
+    display: none;
+}
+
+#proofPreview {
+    display: none;
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    margin-top: 18px;
+    border-radius: 8px;
+    background: #f5eee8;
+}
+
+/* TOMBOL PEMBAYARAN */
+.submit-payment-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #a87983;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.submit-payment-btn:hover {
+    background: #895d67;
+}
+
+/* LINK KEMBALI */
+.back-link {
+    display: block;
+    text-align: center;
+    color: #a87983;
+    font-size: 12px;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+/* FOOTER */
+.payment-footer {
+    padding: 24px;
+    text-align: center;
+    background: #49372c;
+    color: #f8eee5;
+    font-size: 11px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px;
+        min-height: 62px;
+        padding: 8px 4%;
+    }
+
+    .site-header .logo {
+        font-size: 20px;
+    }
+
+    .site-header .main-nav {
+        gap: 10px;
+    }
+
+    .site-header .main-nav a {
+        font-size: 10px;
+    }
+
+    .site-header .nav-actions {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .payment-container {
+        margin-top: 35px;
+    }
+
+    .payment-heading h1 {
+        font-size: 30px;
+    }
+
+    .payment-card {
+        padding: 20px;
+    }
+}
+
+/* =====================================
+   NAVBAR PEMBAYARAN
+   SAMA DENGAN BERANDA DAN CHECKOUT
+===================================== */
+
+.site-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    width: 100% !important;
+    height: 68px !important;
+    min-height: 68px !important;
+    padding: 10px 6% !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: #fffdf9 !important;
+    border-bottom: 1px solid #eee5da !important;
+    box-shadow: 0 3px 12px rgba(57, 39, 29, 0.08) !important;
+}
+
+.site-header > .logo {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #795b43 !important;
+    font-family: Georgia, serif !important;
+    font-size: 17px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+}
+
+.site-header > .main-nav {
+    display: flex !important;
+    position: static !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 22px !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.site-header > .main-nav a {
+    display: inline-block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #695342 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+}
+
+.site-header > .main-nav a:hover,
+.site-header > .main-nav a.active {
+    color: #a47755 !important;
+}
+
+.site-header > .nav-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.site-header .nav-icon {
+    position: relative !important;
+    width: auto !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #49372a !important;
+    text-decoration: none !important;
+}
+
+.site-header .nav-icon svg {
+    display: block !important;
+    width: 19px !important;
+    height: 19px !important;
+}
+
+.site-header .nav-icon b {
+    position: absolute !important;
+    top: -9px !important;
+    right: -10px !important;
+    min-width: 15px !important;
+    height: 15px !important;
+    padding: 0 2px !important;
+    border-radius: 50% !important;
+    background: #795b43 !important;
+    color: white !important;
+    font-size: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.site-header .overflow-wrapper {
+    position: relative !important;
+    z-index: 9999 !important;
+    flex-shrink: 0 !important;
+}
+
+.site-header .overflow-button {
+    position: relative !important;
+    width: 30px !important;
+    height: 30px !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: transparent !important;
+    color: #49372a !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.site-header .overflow-button:hover {
+    background: #f2e9df !important;
+}
+
+.site-header .overflow-button svg {
+    width: 20px !important;
+    height: 20px !important;
+    pointer-events: none !important;
+}
+
+.site-header .overflow-menu {
+    position: absolute !important;
+    z-index: 10001 !important;
+    top: calc(100% + 10px) !important;
+    right: 0 !important;
+    width: 190px !important;
+    padding: 8px !important;
+    background: #fffdf9 !important;
+    border: 1px solid #eadfd2 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 10px 30px #39271d20 !important;
+    display: none !important;
+}
+
+.site-header .overflow-menu.show {
+    display: block !important;
+}
+
+.site-header .overflow-menu a,
+.site-header .overflow-menu button {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 12px !important;
+    border: none !important;
+    background: transparent !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    color: #49372a !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    cursor: pointer !important;
+}
+
+.site-header .overflow-menu a:hover,
+.site-header .overflow-menu button:hover {
+    background: #f5eee6 !important;
+}
+
+.site-header .overflow-menu button {
+    border-top: 1px solid #eee5da !important;
+    margin-top: 5px !important;
+    color: #a34c43 !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#tentang-kami {
+    scroll-margin-top: 85px;
+}
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px !important;
+        min-height: 62px !important;
+        padding: 8px 4% !important;
+    }
+
+    .site-header > .logo {
+        font-size: 13px !important;
+        letter-spacing: 0 !important;
+    }
+
+    .site-header > .main-nav {
+        display: flex !important;
+        gap: 8px !important;
+    }
+
+    .site-header > .main-nav a {
+        font-size: 9px !important;
+    }
+
+    .site-header > .nav-actions {
+        gap: 10px !important;
+    }
+}

@@ -1,0 +1,61 @@
+
+/* =====================================
+   NAVBAR KHUSUS PENGUNJUNG
+===================================== */
+
+.site-header .guest-login {
+    color: #795b43;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.site-header .guest-login:hover {
+    color: #a47755;
+}
+
+/* LOGO DENARA COSMETICS */
+
+.site-header .logo {
+    font-size: 17px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* MENU TENTANG KAMI */
+
+html {
+    scroll-behavior: smooth;
+}
+
+#tentang-kami {
+    scroll-margin-top: 85px;
+}
+
+.site-header .main-nav {
+    gap: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .site-header .logo {
+        font-size: 13px;
+        letter-spacing: 0;
+    }
+
+    .site-header .main-nav {
+        gap: 8px;
+    }
+
+    .site-header .main-nav a {
+        font-size: 9px;
+    }
+
+    .site-header .guest-login {
+        font-size: 10px;
+    }
+}

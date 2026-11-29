@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Saya — Denara Cosmetics</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="pesanan1.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="beranda1.html">DENARA COSMETICS</a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="keranjang1.html" class="nav-icon" title="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <a href="profil1.html" class="nav-icon" title="Profil">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <div class="overflow-wrapper">
+            <button class="overflow-button" id="overflowButton"
+                    type="button" aria-label="Menu lainnya"
+                    aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+                <a href="profil1.html">Profil</a>
+                <a href="pesanan1.html">Pesanan Saya</a>
+                <button type="button" id="logoutButton">Keluar</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="tracking-container">
+
+    <section class="tracking-heading">
+        <span class="eyebrow">DENARA COSMETICS</span>
+        <h1>Pesanan <i>Saya.</i></h1>
+        <p>Pantau perjalanan pesananmu sampai tujuan.</p>
+    </section>
+
+    <div class="order-tabs">
+        <button class="order-tab active" data-filter="Semua">Semua</button>
+        <button class="order-tab" data-filter="Menunggu Pembayaran">Menunggu Pembayaran</button>
+        <button class="order-tab" data-filter="Menunggu Verifikasi">Menunggu Verifikasi</button>
+        <button class="order-tab" data-filter="Diproses">Diproses</button>
+        <button class="order-tab" data-filter="Dikirim">Dikirim</button>
+        <button class="order-tab" data-filter="Selesai">Selesai</button>
+    </div>
+
+    <section id="orderContent"></section>
+
+</main>
+
+<footer class="profile-footer" id="tentang-kami">
+    © 2026 DENARA COSMETICS. SELURUH HAK DILINDUNGI.
+</footer>
+
+<script src="app1.js"></script>
+<script src="pesanan1.js"></script>
+
+</body>
+</html>

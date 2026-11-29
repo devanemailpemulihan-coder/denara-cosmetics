@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Admin | Denara Cosmetics</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="admin1.css" />
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>DENARA COSMETICS</h2>
+        <span>PANEL ADMIN</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#dashboard" class="nav-link active" data-section="dashboard">
+          <span class="nav-icon">◱</span> Dashboard
+        </a>
+
+        <a href="#orders" class="nav-link" data-section="orders">
+          <span class="nav-icon">≡</span> Pesanan
+        </a>
+
+        <a href="#products" class="nav-link" data-section="products">
+          <span class="nav-icon">◈</span> Produk
+        </a>
+
+        <button type="button" class="nav-link logout-btn" id="logoutBtn">
+          <span class="nav-icon">↪</span> Keluar
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mini-avatar" id="sideAvatar">A</div>
+        <div>
+          <strong id="sideName">Admin</strong>
+          <small id="sideRole">Admin</small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Dasbor</h1>
+          <p id="pageSubtitle">Ringkasan performa toko hari ini.</p>
+        </div>
+
+        <button class="profile-btn" id="profileBtn" title="Kelola profil" aria-label="Kelola profil">
+          <span id="headerAvatar">A</span>
+        </button>
+      </header>
+
+      <!-- DASHBOARD -->
+      <section id="dashboard" class="section active">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Total Pesanan</span>
+            <strong id="statTotal">0</strong>
+            <small>Seluruh transaksi</small>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Total Pendapatan</span>
+            <strong id="statPendapatan">Rp 0</strong>
+            <small>Total omzet</small>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Pesanan Selesai</span>
+            <strong id="statSelesai">0</strong>
+            <small>Telah diterima pelanggan</small>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Perlu Diproses</span>
+            <strong id="statProses">0</strong>
+            <small>Menunggu dan sedang diproses</small>
+          </div>
+        </div>
+
+        <!-- GRAFIK -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Penjualan 7 Hari Terakhir</h2>
+              <span class="muted">Total pendapatan per hari</span>
+            </div>
+          </div>
+          <div class="chart" id="chart"></div>
+        </div>
+
+        <!-- PESANAN TERBARU -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Pesanan Terbaru</h2>
+            <button class="btn-ghost" data-goto="orders">
+              Lihat Semua →
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID Pesanan</th>
+                  <th>Pelanggan</th>
+                  <th>Produk</th>
+                  <th>Tanggal</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="recentBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- PESANAN -->
+      <section id="orders" class="section">
+        <div class="card">
+          <div class="toolbar">
+            <input type="search" id="searchInput" placeholder="Cari ID pesanan, pelanggan, atau produk..." />
+
+            <select id="statusFilter">
+              <option value="all">Semua Status</option>
+              <option value="Menunggu Pembayaran">Menunggu Pembayaran</option>
+              <option value="Menunggu Verifikasi">Menunggu Verifikasi</option>
+              <option value="Diproses">Diproses</option>
+              <option value="Dikirim">Dikirim</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+
+            <select id="sortSelect">
+              <option value="date-desc">Tanggal: terbaru</option>
+              <option value="date-asc">Tanggal: terlama</option>
+              <option value="total-desc">Total: tertinggi</option>
+              <option value="total-asc">Total: terendah</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID Pesanan</th>
+                  <th>Pelanggan</th>
+                  <th>Produk</th>
+                  <th class="sortable" id="thTanggal" title="Klik untuk mengurutkan">
+                    Tanggal <span id="sortIcon">↓</span>
+                  </th>
+                  <th>Total</th>
+                  <th>Status / Detail</th>
+                </tr>
+              </thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+          </div>
+
+          <p class="muted" id="orderCount"></p>
+        </div>
+      </section>
+
+      <!-- PRODUK -->
+      <section id="products" class="section">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Daftar Produk</h2>
+              <span class="muted" id="productCount"></span>
+            </div>
+
+            <button class="btn-primary" id="addProductBtn">
+              + Tambah Produk
+            </button>
+          </div>
+
+          <div class="toolbar">
+            <input type="search" id="productSearch" placeholder="Cari nama produk..." />
+
+            <select id="categoryFilter">
+              <option value="all">Semua Kategori</option>
+              <option value="Facial Wash">Facial Wash</option>
+              <option value="Moisturizer">Moisturizer</option>
+              <option value="Sunscreen">Sunscreen</option>
+              <option value="Serum">Serum</option>
+            </select>
+
+            <select id="productStatusFilter">
+              <option value="all">Semua Status</option>
+              <option value="aktif">Aktif</option>
+              <option value="nonaktif">Nonaktif</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Produk</th>
+                  <th>Kategori</th>
+                  <th>Harga</th>
+                  <th>Stok</th>
+                  <th>Tampilkan di Toko</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="productsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL PROFIL -->
+  <div class="modal-overlay" id="profileModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Kelola Profil</h2>
+        <button class="close-btn" id="closeModal" aria-label="Tutup">×</button>
+      </div>
+
+      <form id="profileForm">
+        <div class="avatar-edit">
+          <div class="avatar-preview" id="avatarPreview">A</div>
+          <div>
+            <label class="btn-outline" for="fotoInput">Ganti Foto</label>
+            <input type="file" id="fotoInput" accept="image/*" hidden />
+            <button type="button" class="btn-link" id="hapusFoto">Hapus foto</button>
+          </div>
+        </div>
+
+        <label class="field">
+          Nama Lengkap
+          <input type="text" id="pNama" required />
+        </label>
+
+        <label class="field">
+          Email
+          <input type="email" id="pEmail" required />
+        </label>
+
+        <label class="field">
+          Nomor Telepon
+          <input type="tel" id="pTelepon" />
+        </label>
+
+        <label class="field">
+          Jabatan
+          <input type="text" id="pJabatan" />
+        </label>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="batalProfil">Batal</button>
+          <button type="submit" class="btn-primary">Simpan Profil</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL PRODUK -->
+  <div class="modal-overlay" id="productModal" hidden>
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="prTitle">
+      <div class="modal-head">
+        <h2 id="prTitle">Tambah Produk</h2>
+        <button class="close-btn" id="closeProductModal" aria-label="Tutup">×</button>
+      </div>
+
+      <form id="productForm">
+        <div class="avatar-edit">
+          <div class="product-preview" id="prPreview">P</div>
+          <div>
+            <label class="btn-outline" for="prFoto">Pilih Foto Produk</label>
+            <input type="file" id="prFoto" accept="image/*" hidden />
+            <button type="button" class="btn-link" id="prFotoHapus">Hapus foto</button>
+          </div>
+        </div>
+
+        <label class="field">
+          Nama Produk
+          <input type="text" id="prNama" required />
+        </label>
+
+        <div class="form-row">
+          <label class="field">
+            Kategori
+            <select id="prKategori">
+              <option value="Facial Wash">Facial Wash</option>
+              <option value="Moisturizer">Moisturizer</option>
+              <option value="Sunscreen">Sunscreen</option>
+              <option value="Serum">Serum</option>
+            </select>
+          </label>
+
+          <label class="field">
+            Harga (Rp)
+            <input type="number" id="prHarga" min="0" step="1000" required />
+          </label>
+
+          <label class="field">
+            Stok
+            <input type="number" id="prStok" min="0" step="1" required />
+          </label>
+        </div>
+
+        <label class="field">
+          Deskripsi
+          <textarea id="prDeskripsi" rows="3"></textarea>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="prAktif" checked />
+          Tampilkan produk di toko
+        </label>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="batalProduk">Batal</button>
+          <button type="submit" class="btn-primary">Simpan Produk</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- NOTIFIKASI TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="loginadmin1.js"></script>
+  <script src="admin1.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk — Denara Cosmetics</title>
+
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="kategori1.css">
+    <link rel="stylesheet" href="kategori-guest.css">
+</head>
+<body>
+
+<header class="site-header">
+
+    <a class="logo" href="beranda-guest.html">
+        DENARA COSMETICS
+    </a>
+
+    <nav class="main-nav">
+        <a href="beranda-guest.html">Beranda</a>
+        <a class="active" href="kategori-guest.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <a href="keranjang-guest.html" class="nav-icon" aria-label="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.8h8.9a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <a href="login1.html"
+           class="guest-login"
+           style="
+               display: inline-flex;
+               align-items: center;
+               justify-content: center;
+               padding: 11px 22px;
+               background: #000000;
+               color: #ffffff;
+               border-radius: 8px;
+               text-decoration: none;
+               font-size: 13px;
+               font-weight: 600;
+               white-space: nowrap;
+           ">
+            Masuk / Daftar
+        </a>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section class="category-hero">
+        <div class="category-hero-content">
+
+            <span class="eyebrow">KOLEKSI DENARA</span>
+
+            <h1>
+                Temukan<br>
+                <i>perawatan harianmu.</i>
+            </h1>
+
+            <p>
+                Pilih perawatan yang sesuai dengan kebutuhan
+                kulitmu. Rawat kulit dengan cara yang sederhana.
+            </p>
+
+            <span class="collection-number"></span>
+
+        </div>
+    </section>
+
+    <section class="container category-content">
+
+        <div class="category-heading">
+            <div>
+                <span class="eyebrow">PRODUK KAMI</span>
+                <h2 class="section-title">Semua koleksi.</h2>
+            </div>
+
+            <span class="product-total" id="productTotal">
+                4 PRODUK
+            </span>
+        </div>
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-category="Semua">
+                Semua
+            </button>
+
+            <button class="filter-btn" data-category="Facial Wash">
+                Pembersih Wajah
+            </button>
+
+            <button class="filter-btn" data-category="Moisturizer">
+                Pelembap
+            </button>
+
+            <button class="filter-btn" data-category="Sunscreen">
+                Tabir Surya
+            </button>
+
+            <button class="filter-btn" data-category="Serum">
+                Serum
+            </button>
+
+        </div>
+
+        <div class="product-grid" id="categoryProducts"></div>
+
+        <div class="empty-category" id="emptyCategory">
+            Produk tidak ditemukan.
+        </div>
+
+    </section>
+
+    <section class="category-message">
+        <span>✳</span>
+        <h2>Rutinitas sederhana.<br><i>Perawatan penuh makna.</i></h2>
+        <p>Perawatan sederhana untuk menemani harimu.</p>
+    </section>
+
+</main>
+
+<footer class="footer" id="tentang-kami">
+
+    <div>
+        <a class="logo" href="beranda-guest.html">
+            DENARA COSMETICS
+        </a>
+        <p>Merawat kulit, merayakan versi terbaik dirimu.</p>
+    </div>
+
+    <div>
+        <b>JELAJAHI</b>
+        <a href="kategori-guest.html">Semua produk</a>
+        <a href="login1.html">Masuk ke akun</a>
+    </div>
+
+    <div>
+        <b>BUTUH BANTUAN?</b>
+        <span>hello@denaracosmetics.id</span>
+        <span>Senin–Sabtu, 09.00–17.00</span>
+    </div>
+
+    <small class="copyright">
+        © 2026 DENARA COSMETICS. DIBUAT DENGAN SEPENUH HATI.
+    </small>
+
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="app1.js"></script>
+<script src="kategori1.js"></script>
+
+</body>
+</html>

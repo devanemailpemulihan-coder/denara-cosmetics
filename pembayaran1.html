@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran — Denara Cosmetics</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="pembayaran1.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="beranda1.html">DENARA COSMETICS</a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="keranjang1.html" class="nav-icon" title="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.4 12.5a2 2 0 0 0 2 1.5h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="18" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <a href="profil1.html" class="nav-icon" title="Profil">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <div class="overflow-wrapper">
+            <button class="overflow-button" id="overflowButton"
+                type="button" aria-label="Menu lainnya" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+                <a href="profil1.html">Profil</a>
+                <a href="pesanan1.html">Pesanan Saya</a>
+                <button type="button" id="logoutButton">Keluar</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="payment-container">
+
+    <div class="payment-heading">
+        <span class="eyebrow">DENARA COSMETICS</span>
+        <h1>Selesaikan <i>Pembayaran.</i></h1>
+        <p>Silakan selesaikan pembayaran pesananmu.</p>
+    </div>
+
+    <section class="payment-card">
+
+        <div class="payment-status">
+            <span class="status-dot"></span>
+            MENUNGGU PEMBAYARAN
+        </div>
+
+        <p class="order-number" id="orderNumber">Nomor Pesanan: -</p>
+
+        <div class="total-box">
+            <span>Total Tagihan</span>
+            <h2 id="paymentTotal">Rp0</h2>
+        </div>
+
+        <div id="bankSection">
+            <h3>Transfer Bank</h3>
+            <p class="section-description">
+                Pilih rekening tujuan untuk pembayaran.
+            </p>
+
+            <div class="bank-options">
+                <label class="bank-option">
+                    <input type="radio" name="bank" value="BCA" checked>
+                    <span>
+                        <b>BCA</b>
+                        <small>0000000001</small>
+                        <small>DENARA DEMO</small>
+                    </span>
+                </label>
+
+                <label class="bank-option">
+                    <input type="radio" name="bank" value="BRI">
+                    <span>
+                        <b>BRI</b>
+                        <small>0000000002</small>
+                        <small>DENARA DEMO</small>
+                    </span>
+                </label>
+
+                <label class="bank-option">
+                    <input type="radio" name="bank" value="Mandiri">
+                    <span>
+                        <b>Mandiri</b>
+                        <small>0000000003</small>
+                        <small>DENARA DEMO</small>
+                    </span>
+                </label>
+            </div>
+
+            
+        </div>
+
+        <div id="qrisSection" style="display:none;">
+            <h3>Pembayaran QRIS</h3>
+            <p class="section-description">
+                Pindai kode QR menggunakan aplikasi pembayaran yang mendukung QRIS.
+            </p>
+
+            <img src="qris1.jpg" alt="QRIS Denara Cosmetics" class="qris-payment">
+
+            
+        </div>
+
+        <form id="proofForm">
+            <div class="upload-section">
+                <h3>Unggah Bukti Pembayaran</h3>
+                <p class="section-description">
+                    Pilih gambar bukti pembayaran dari perangkatmu.
+                </p>
+
+                <label for="proofFile" class="upload-box">
+                    <span class="upload-icon">＋</span>
+                    <b>Pilih Foto Bukti Transfer</b>
+                    <small>Format JPG, PNG, atau WEBP</small>
+                </label>
+
+                <input type="file" id="proofFile"
+                    accept="image/jpeg,image/png,image/webp" required>
+
+                <img id="proofPreview" alt="Pratinjau bukti pembayaran">
+
+                <button type="submit" class="submit-payment-btn">
+                    KIRIM BUKTI PEMBAYARAN ↗
+                </button>
+            </div>
+        </form>
+
+        <a href="pesanan1.html" class="back-link">
+            Lihat Pesanan Saya
+        </a>
+
+    </section>
+</main>
+
+<footer class="payment-footer" id="tentang-kami">
+    © 2026 Denara Cosmetics. Seluruh Hak Dilindungi.
+</footer>
+
+<script src="app1.js"></script>
+<script src="pembayaran1.js"></script>
+</body>
+</html>

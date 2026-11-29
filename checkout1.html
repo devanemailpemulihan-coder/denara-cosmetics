@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout — Denara Cosmetics</title>
+
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="checkout1.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="site-header">
+
+    <a class="logo" href="beranda1.html">
+        DENARA COSMETICS
+    </a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <!-- IKON KERANJANG -->
+        <a href="keranjang1.html" class="nav-icon" aria-label="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.8h8.9a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <!-- IKON AKUN -->
+        <a href="profil1.html" class="nav-icon" aria-label="Akun">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <!-- MENU TITIK TIGA -->
+        <div class="overflow-wrapper">
+
+            <button class="overflow-button"
+                    id="overflowButton"
+                    type="button"
+                    aria-label="Menu lainnya"
+                    aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+
+                <a href="profil1.html">
+                    <span>♙</span> Profil
+                </a>
+
+                <a href="pesanan1.html">
+                    <span>▤</span> Pesanan Saya
+                </a>
+
+                <button type="button" id="logoutButton">
+                    <span>↪</span> Keluar
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<!-- KONTEN CHECKOUT -->
+<main class="checkout-container">
+
+    <div class="checkout-heading">
+        <span class="eyebrow">TINGGAL SELANGKAH LAGI</span>
+        <h1>Selesaikan <i>pesananmu.</i></h1>
+        <p>Lengkapi informasi pengiriman dan pembayaran.</p>
+    </div>
+
+    <form id="checkoutForm">
+        <div class="checkout-layout">
+
+            <div class="checkout-main">
+
+                <!-- ALAMAT PENGIRIMAN -->
+                <section class="checkout-card">
+                    <div class="card-heading">
+                        <span>01</span>
+                        <div>
+                            <h2>Alamat Pengiriman</h2>
+                            <p>Masukkan alamat tujuan pesananmu.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="field full">
+                            <label for="recipient">Nama penerima</label>
+                            <input type="text" id="recipient"
+                                placeholder="Nama lengkap penerima" required>
+                        </div>
+
+                        <div class="field full">
+                            <label for="phone">Nomor telepon</label>
+                            <input type="tel" id="phone"
+                                placeholder="08xxxxxxxxxx" required>
+                        </div>
+
+                        <div class="field full">
+                            <label for="address">Alamat lengkap</label>
+                            <textarea id="address"
+                                placeholder="Nama jalan, nomor rumah, RT/RW, patokan"
+                                rows="3" required></textarea>
+                        </div>
+
+                        <div class="field">
+                            <label for="province">Provinsi</label>
+                            <input type="text" id="province"
+                                placeholder="Contoh: Jawa Timur" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="city">Kota / Kabupaten</label>
+                            <input type="text" id="city"
+                                placeholder="Contoh: Malang" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="district">Kecamatan</label>
+                            <input type="text" id="district"
+                                placeholder="Nama kecamatan" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="village">Desa / Kelurahan</label>
+                            <input type="text" id="village"
+                                placeholder="Nama desa / kelurahan" required>
+                        </div>
+
+                        <div class="field full">
+                            <label for="note">Catatan untuk kurir (opsional)</label>
+                            <textarea id="note"
+                                placeholder="Contoh: Rumah pagar hitam"
+                                rows="2"></textarea>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- METODE PENGIRIMAN -->
+                <section class="checkout-card">
+                    <div class="card-heading">
+                        <span>02</span>
+                        <div>
+                            <h2>Metode Pengiriman</h2>
+                            <p>Pilih layanan pengiriman pesananmu.</p>
+                        </div>
+                    </div>
+
+                    <div class="option-list">
+
+                        <label class="shipping-option">
+                            <input type="radio" name="shipping"
+                                value="JNE Reguler" checked>
+
+                            <span class="option-details">
+                                <b>JNE Reguler</b>
+                                <small>Estimasi 2–3 hari</small>
+                            </span>
+
+                            <strong>Rp15.000</strong>
+                        </label>
+
+                        <label class="shipping-option">
+                            <input type="radio" name="shipping"
+                                value="J&T Express">
+
+                            <span class="option-details">
+                                <b>J&T Express</b>
+                                <small>Estimasi 1–2 hari</small>
+                            </span>
+
+                            <strong>Rp20.000</strong>
+                        </label>
+
+                    </div>
+                </section>
+
+                <!-- METODE PEMBAYARAN -->
+                <section class="checkout-card">
+                    <div class="card-heading">
+                        <span>03</span>
+                        <div>
+                            <h2>Metode Pembayaran</h2>
+                            <p>Pilih metode pembayaran yang tersedia.</p>
+                        </div>
+                    </div>
+
+                    <div class="payment-options">
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment"
+                                value="Transfer Bank" checked>
+
+                            <span>
+                                <b>Transfer Bank</b>
+                                <small>BCA, BRI, atau Mandiri</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="COD">
+
+                            <span>
+                                <b>Bayar di Tempat (COD)</b>
+                                <small>Bayar kepada kurir saat pesanan tiba</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="QRIS">
+
+                            <span>
+                                <b>QRIS</b>
+                                <small>Pembayaran menggunakan kode QR</small>
+                            </span>
+                        </label>
+
+                    </div>
+
+                    <div class="payment-detail" id="paymentDetail"></div>
+                </section>
+
+            </div>
+
+            <!-- RINGKASAN PESANAN -->
+            <aside class="checkout-summary">
+                <span class="eyebrow">PESANANMU</span>
+                <h2>Ringkasan Pesanan</h2>
+
+                <div id="checkoutItems"></div>
+
+                <div class="summary-line">
+                    <span>Subtotal produk</span>
+                    <b id="checkoutSubtotal">Rp0</b>
+                </div>
+
+                <div class="summary-line">
+                    <span>Ongkos kirim</span>
+                    <b id="shippingPrice">Rp15.000</b>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total pembayaran</span>
+                    <b id="checkoutTotal">Rp0</b>
+                </div>
+
+                <button type="submit" class="place-order-btn" id="placeOrderBtn">
+                    LANJUTKAN PEMBAYARAN ↗
+                </button>
+
+            </aside>
+
+        </div>
+    </form>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" id="tentang-kami">
+
+    <div>
+        <a class="logo" href="beranda1.html">
+            DENARA COSMETICS
+        </a>
+        <p>Merawat kulit, merayakan versi terbaik dirimu.</p>
+    </div>
+
+    <div>
+        <b>JELAJAHI</b>
+        <a href="kategori1.html">Semua Produk</a>
+        <a href="profil1.html">Akun Saya</a>
+        <a href="pesanan1.html">Pesanan Saya</a>
+    </div>
+
+    <div>
+        <b>BUTUH BANTUAN?</b>
+        <span>hello@denaracosmetics.id</span>
+        <span>Senin–Sabtu, 09.00–17.00</span>
+    </div>
+
+    <small class="copyright">
+        © 2026 DENARA COSMETICS. DIBUAT DENGAN SEPENUH HATI.
+    </small>
+
+</footer>
+
+<script src="app1.js"></script>
+<script src="checkout1.js"></script>
+
+</body>
+</html>

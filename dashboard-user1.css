@@ -1,0 +1,713 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #faf7f2;
+    color: #49372c;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    min-height: 68px;
+    padding: 10px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee5da;
+    box-shadow: 0 2px 10px rgba(0,0,0,.04);
+}
+
+.logo {
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo small {
+    display: block;
+    margin-top: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.main-nav,
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.main-nav a,
+.nav-link {
+    color: #695342;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.main-nav a:hover,
+.nav-link:hover {
+    color: #a17b5d;
+}
+
+#cartCount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    margin-left: 3px;
+    background: #795b43;
+    color: white;
+    border-radius: 50%;
+    font-size: 9px;
+}
+
+/* DASHBOARD */
+.dashboard-container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 45px auto 70px;
+}
+
+.welcome-section {
+    padding: 38px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #eee5da;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    color: #a18468;
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.welcome-section h1 {
+    margin: 12px 0 8px;
+    color: #49372c;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.welcome-section p {
+    margin: 0;
+    color: #88786b;
+    font-size: 13px;
+}
+
+.shop-button {
+    padding: 14px 22px;
+    background: #795b43;
+    color: white;
+    border-radius: 5px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.shop-button:hover {
+    background: #49372c;
+}
+
+/* STATISTIK */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 25px 0 45px;
+}
+
+.stat-card {
+    padding: 24px;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 9px;
+}
+
+.stat-icon {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    margin: 0;
+    color: #88786b;
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    margin: 9px 0;
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.stat-card span {
+    color: #a99b8f;
+    font-size: 10px;
+}
+
+/* SECTION */
+.dashboard-content,
+.quick-menu {
+    margin-top: 38px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    margin: 7px 0 0;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.section-heading > a {
+    color: #795b43;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* PESANAN */
+.recent-orders {
+    display: grid;
+    gap: 12px;
+}
+
+.order-item {
+    padding: 20px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 8px;
+}
+
+.order-item h3 {
+    margin: 0 0 7px;
+    color: #49372c;
+    font-size: 13px;
+}
+
+.order-item p {
+    margin: 4px 0;
+    color: #96877b;
+    font-size: 11px;
+}
+
+.order-right {
+    text-align: right;
+}
+
+.order-total {
+    margin-bottom: 8px;
+    color: #795b43;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 7px 10px;
+    background: #f3eadf;
+    color: #795b43;
+    border-radius: 20px;
+    font-size: 9px;
+}
+
+.empty-state {
+    padding: 35px 20px;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.empty-state h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.empty-state p {
+    color: #96877b;
+    font-size: 12px;
+}
+
+.empty-state a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #795b43;
+    font-size: 12px;
+}
+
+/* MENU CEPAT */
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.quick-card {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 8px;
+    color: #49372c;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.quick-card:hover {
+    border-color: #c6a98d;
+    transform: translateY(-2px);
+}
+
+.quick-card > span {
+    font-size: 25px;
+}
+
+.quick-card h3 {
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+.quick-card p {
+    margin: 0;
+    color: #96877b;
+    font-size: 10px;
+}
+
+.quick-card b {
+    margin-left: auto;
+    color: #a18468;
+}
+
+/* FOOTER */
+.dashboard-footer {
+    padding: 25px;
+    background: #fffdf9;
+    border-top: 1px solid #eee5da;
+    text-align: center;
+}
+
+.dashboard-footer p {
+    color: #a18468;
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .site-header {
+        min-height: 62px;
+        padding: 8px 4%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav a,
+    .nav-link {
+        font-size: 10px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .dashboard-container {
+        width: 92%;
+        margin-top: 25px;
+    }
+
+    .welcome-section {
+        padding: 25px 20px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .welcome-section h1 {
+        font-size: 26px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .order-right {
+        text-align: left;
+    }
+}
+
+@media (max-width: 430px) {
+    .main-nav {
+        display: none;
+    }
+}
+
+/* =====================================
+   NAVBAR DASHBOARD - SAMA DENGAN BERANDA
+===================================== */
+
+.site-header {
+    height: 68px;
+    min-height: 68px;
+    padding: 10px 6%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee5da;
+    box-shadow: 0 3px 12px rgba(57, 39, 29, 0.08);
+}
+
+.site-header .logo {
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.site-header .logo span {
+    font-size: 10px;
+    vertical-align: top;
+}
+
+.site-header .logo small {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+.site-header .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.site-header .main-nav a {
+    text-decoration: none;
+    color: #695342;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+    color: #a47755;
+}
+
+.site-header .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.site-header .nav-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #49372a;
+    text-decoration: none;
+}
+
+.site-header .nav-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.site-header .nav-icon:hover {
+    color: #a47755;
+}
+
+.site-header .nav-icon b {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: #795b43;
+    color: white;
+    font-size: 8px;
+    min-width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* MENU TITIK TIGA */
+
+.site-header .overflow-wrapper {
+    position: relative;
+    z-index: 9999;
+    flex-shrink: 0;
+}
+
+.site-header .overflow-button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: transparent;
+    color: #49372a;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: .3s;
+    position: relative;
+    z-index: 10000;
+}
+
+.site-header .overflow-button:hover {
+    background: #f2e9df;
+}
+
+.site-header .overflow-button svg {
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+.site-header .overflow-menu {
+    position: absolute;
+    z-index: 10001;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    padding: 8px;
+    background: #fffdf9;
+    border: 1px solid #eadfd2;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px #39271d20;
+    display: none;
+}
+
+.site-header .overflow-menu.show {
+    display: block;
+    animation: menuAppear .2s ease;
+}
+
+.site-header .overflow-menu a,
+.site-header .overflow-menu button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    text-decoration: none;
+    color: #49372a;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.site-header .overflow-menu a:hover,
+.site-header .overflow-menu button:hover {
+    background: #f5eee6;
+}
+
+.site-header .overflow-menu span {
+    width: 18px;
+    font-size: 17px;
+    color: #947354;
+}
+
+.site-header .overflow-menu button {
+    border-top: 1px solid #eee5da;
+    border-radius: 0;
+    margin-top: 5px;
+    color: #a34c43;
+}
+
+@keyframes menuAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px;
+        min-height: 62px;
+        padding: 8px 4%;
+    }
+
+    .site-header .logo {
+        font-size: 20px;
+    }
+
+    .site-header .main-nav {
+        gap: 10px;
+    }
+
+    .site-header .main-nav a {
+        font-size: 10px;
+    }
+
+    .site-header .nav-actions {
+        gap: 10px;
+    }
+
+    .site-header .nav-icon svg {
+        width: 19px;
+        height: 19px;
+    }
+}
+
+/* PENYESUAIAN NAVBAR DENARA */
+
+.site-header {
+    height: 68px;
+    min-height: 68px;
+    padding: 10px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-header .logo {
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-header .logo span,
+.site-header .logo small {
+    display: none;
+}
+
+.site-header .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.site-header .main-nav a {
+    color: #695342;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.site-header .main-nav a:hover {
+    color: #a47755;
+}
+
+.site-header .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.site-header .nav-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px;
+        min-height: 62px;
+        padding: 8px 4%;
+    }
+
+    .site-header .logo {
+        font-size: 13px;
+        letter-spacing: 0;
+    }
+
+    .site-header .main-nav {
+        gap: 8px;
+    }
+
+    .site-header .main-nav a {
+        font-size: 9px;
+    }
+
+    .site-header .nav-actions {
+        gap: 10px;
+    }
+}

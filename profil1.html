@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya — Denara Cosmetics</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="profil1.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="beranda1.html">DENARA COSMETICS</a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="keranjang1.html" class="nav-icon" aria-label="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <a href="profil1.html" class="nav-icon active" aria-label="Akun">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <div class="overflow-wrapper">
+            <button class="overflow-button" id="overflowButton"
+                    type="button" aria-label="Menu lainnya"
+                    aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+                <a href="profil1.html">Profil</a>
+                <a href="pesanan1.html">Pesanan Saya</a>
+                <button type="button" id="logoutButton">Keluar</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="profile-container">
+
+    <section class="profile-heading">
+        <span class="eyebrow">DENARA COSMETICS</span>
+        <h1>Profil <i>Saya.</i></h1>
+        <p>Kelola informasi akun dan data pribadi kamu.</p>
+    </section>
+
+    <section class="profile-card">
+
+        <!-- TAMPILAN PROFIL -->
+        <div id="profileView">
+
+            <div class="profile-top">
+                <img id="profilePreview"
+                     src="https://placehold.co/120x120?text=Foto"
+                     alt="Foto Profil">
+
+                <div class="profile-identity">
+                    <span class="eyebrow">ANGGOTA DENARA</span>
+                    <h2 id="displayName">Nama Pengguna</h2>
+                    <p id="displayEmail">Email belum diisi</p>
+                </div>
+            </div>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-information">
+                <div class="info-item">
+                    <span>Nama Lengkap</span>
+                    <b id="displayFullName">Belum diisi</b>
+                </div>
+
+                <div class="info-item">
+                    <span>Email</span>
+                    <b id="displayEmailFull">Belum diisi</b>
+                </div>
+
+                <div class="info-item">
+                    <span>Nomor HP</span>
+                    <b id="displayPhone">Belum diisi</b>
+                </div>
+
+                <div class="info-item">
+                    <span>Jenis Kelamin</span>
+                    <b id="displayGender">Belum diisi</b>
+                </div>
+
+                <div class="info-item">
+                    <span>Tanggal Lahir</span>
+                    <b id="displayBirth">Belum diisi</b>
+                </div>
+            </div>
+
+            <button type="button" class="edit-profile-btn" id="editButton">
+                EDIT PROFIL ↗
+            </button>
+
+        </div>
+
+        <!-- FORM EDIT PROFIL -->
+        <div id="profileEdit" class="hidden">
+
+            <div class="edit-heading">
+                <h2>Edit Informasi Profil</h2>
+                <p>Perbarui informasi akun Denara kamu.</p>
+            </div>
+
+            <div class="profile-photo-area">
+                <img id="editPhotoPreview"
+                     src="https://placehold.co/120x120?text=Foto"
+                     alt="Foto Profil">
+
+                <label for="photoInput" class="photo-button">
+                    Ganti Foto
+                </label>
+
+                <input type="file" id="photoInput" accept="image/*" hidden>
+            </div>
+
+            <form id="profileForm">
+
+                <div class="profile-grid">
+
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Nomor HP</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Jenis Kelamin</label>
+                        <select id="gender">
+                            <option value="">Pilih jenis kelamin</option>
+                            <option value="Laki-laki">Laki-laki</option>
+                            <option value="Perempuan">Perempuan</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="birth">Tanggal Lahir</label>
+                        <input type="date" id="birth">
+                    </div>
+
+                </div>
+
+                <div class="edit-actions">
+                    <button type="submit" class="save-profile">
+                        SIMPAN PERUBAHAN
+                    </button>
+
+                    <button type="button" class="cancel-profile" id="cancelButton">
+                        BATAL
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <div class="profile-logout">
+            <button type="button" id="logoutButton2">
+                Keluar dari Akun
+            </button>
+        </div>
+
+    </section>
+</main>
+
+<footer class="profile-footer" id="tentang-kami">
+    © 2026 DENARA COSMETICS. SELURUH HAK DILINDUNGI.
+</footer>
+
+<script src="app1.js"></script>
+<script src="profil1.js"></script>
+
+</body>
+</html>

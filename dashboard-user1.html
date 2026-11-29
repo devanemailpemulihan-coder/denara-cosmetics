@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Saya | Denara Cosmetics</title>
+
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="dashboard-user1.css">
+</head>
+<body>
+
+<header class="site-header">
+
+    <a class="logo" href="beranda1.html">DENARA COSMETICS</a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <a href="keranjang1.html" class="nav-icon" aria-label="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.8h8.9a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <a href="profil1.html" class="nav-icon" aria-label="Akun">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <div class="overflow-wrapper">
+
+            <button class="overflow-button"
+                    id="overflowButton"
+                    aria-label="Menu lainnya"
+                    aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+
+                <a href="profil1.html">
+                    <span>♙</span> Profil
+                </a>
+
+                <a href="pesanan1.html">
+                    <span>▤</span> Pesanan Saya
+                </a>
+
+                <button type="button" id="logoutButton">
+                    <span>↪</span> Keluar
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="welcome-section">
+        <div>
+            <span class="eyebrow">DENARA COSMETICS</span>
+            <h1>Halo, <span id="userName">Pelanggan</span>!</h1>
+            <p>Selamat datang di dashboard akun kamu.</p>
+        </div>
+
+        <a href="kategori1.html" class="shop-button">
+            MULAI BELANJA
+        </a>
+    </section>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <div class="stat-icon">🛍️</div>
+            <p>Total Pesanan</p>
+            <h2 id="totalOrders">0</h2>
+            <span>Seluruh pesanan kamu</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">⏳</div>
+            <p>Dalam Proses</p>
+            <h2 id="activeOrders">0</h2>
+            <span>Pesanan belum selesai</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">✓</div>
+            <p>Pesanan Selesai</p>
+            <h2 id="completedOrders">0</h2>
+            <span>Pesanan telah diterima</span>
+        </div>
+
+    </section>
+
+    <section class="dashboard-content">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">RIWAYAT PESANAN</span>
+                <h2>Pesanan Terbaru</h2>
+            </div>
+
+            <a href="pesanan1.html">Lihat Semua →</a>
+        </div>
+
+        <div id="recentOrders" class="recent-orders">
+            <div class="empty-state">
+                <h3>Belum Ada Pesanan</h3>
+                <p>Pesanan kamu akan muncul di sini.</p>
+                <a href="kategori1.html">Jelajahi Produk</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="quick-menu">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">AKSES CEPAT</span>
+                <h2>Akses Cepat</h2>
+            </div>
+        </div>
+
+        <div class="quick-grid">
+
+            <a href="profil1.html" class="quick-card">
+                <span>👤</span>
+                <div>
+                    <h3>Profil Saya</h3>
+                    <p>Atur informasi akun</p>
+                </div>
+                <b>→</b>
+            </a>
+
+            <a href="pesanan1.html" class="quick-card">
+                <span>📦</span>
+                <div>
+                    <h3>Riwayat Pesanan</h3>
+                    <p>Lihat status pesanan</p>
+                </div>
+                <b>→</b>
+            </a>
+
+            <a href="keranjang1.html" class="quick-card">
+                <span>🛒</span>
+                <div>
+                    <h3>Keranjang</h3>
+                    <p>Lihat produk pilihanmu</p>
+                </div>
+                <b>→</b>
+            </a>
+
+            <a href="kategori1.html" class="quick-card">
+                <span>💄</span>
+                <div>
+                    <h3>Belanja Produk</h3>
+                    <p>Temukan produk favorit</p>
+                </div>
+                <b>→</b>
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="dashboard-footer" id="tentang-kami">
+    <p>© 2026 DENARA COSMETICS. SELURUH HAK DILINDUNGI.</p>
+</footer>
+
+<script src="app1.js"></script>
+<script src="dashboard-user1.js"></script>
+
+</body>
+</html>

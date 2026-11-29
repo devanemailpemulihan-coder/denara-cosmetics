@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategori — Denara Cosmetics</title>
+
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="kategori1.css">
+</head>
+<body>
+
+<header class="site-header">
+
+    <a class="logo" href="beranda1.html">
+        DENARA COSMETICS
+    </a>
+
+    <nav class="main-nav">
+        <a href="beranda1.html">Beranda</a>
+        <a class="active" href="kategori1.html">Produk</a>
+        <a href="#tentang-kami">Tentang Kami</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <!-- IKON KERANJANG -->
+        <a href="keranjang1.html" class="nav-icon" aria-label="Keranjang">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.8h8.9a2 2 0 0 0 2-1.6L22 7H6"/>
+                <circle cx="10" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+            </svg>
+            <b id="cartCount">0</b>
+        </a>
+
+        <!-- IKON AKUN -->
+        <a href="profil1.html" class="nav-icon" aria-label="Akun">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.7"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+            </svg>
+        </a>
+
+        <!-- MENU TITIK TIGA -->
+        <div class="overflow-wrapper">
+
+            <button class="overflow-button"
+                    id="overflowButton"
+                    aria-label="Menu lainnya"
+                    aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.7"/>
+                    <circle cx="12" cy="12" r="1.7"/>
+                    <circle cx="12" cy="19" r="1.7"/>
+                </svg>
+            </button>
+
+            <div class="overflow-menu" id="overflowMenu">
+
+                <a href="dashboard-user1.html">
+                    <span>▦</span> Dashboard Saya
+                </a>
+
+                <a href="profil1.html">
+                    <span>♙</span> Profil
+                </a>
+
+                <a href="pesanan1.html">
+                    <span>▤</span> Pesanan Saya
+                </a>
+
+                <button type="button" id="logoutButton">
+                    <span>↪</span> Keluar
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+</header>
+
+<main>
+
+    <!-- BAGIAN PEMBUKA KATEGORI -->
+    <section class="category-hero">
+
+        <div class="category-hero-content">
+
+            <span class="eyebrow">KOLEKSI DENARA</span>
+
+            <h1>
+                Temukan<br>
+                <i>perawatan harianmu.</i>
+            </h1>
+
+            <p>
+                Pilih perawatan yang sesuai dengan kebutuhan
+                kulitmu. Rawat kulit dengan cara yang sederhana.
+            </p>
+
+            <span class="collection-number"></span>
+
+        </div>
+
+    </section>
+
+    <!-- DAFTAR PRODUK -->
+    <section class="container category-content">
+
+        <div class="category-heading">
+            <div>
+                <span class="eyebrow">PRODUK KAMI</span>
+                <h2 class="section-title">Semua Koleksi.</h2>
+            </div>
+
+            <span class="product-total" id="productTotal">
+                4 PRODUK
+            </span>
+        </div>
+
+        <!-- FILTER KATEGORI -->
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-category="Semua">
+                Semua
+            </button>
+
+            <button class="filter-btn" data-category="Facial Wash">
+                Pembersih Wajah
+            </button>
+
+            <button class="filter-btn" data-category="Moisturizer">
+                Pelembap
+            </button>
+
+            <button class="filter-btn" data-category="Sunscreen">
+                Tabir Surya
+            </button>
+
+            <button class="filter-btn" data-category="Serum">
+                Serum
+            </button>
+
+        </div>
+
+        <div class="product-grid" id="categoryProducts"></div>
+
+        <div class="empty-category" id="emptyCategory">
+            Produk tidak ditemukan.
+        </div>
+
+    </section>
+
+    <!-- PESAN DENARA -->
+    <section class="category-message">
+        <span>✳</span>
+
+        <h2>
+            Rutinitas sederhana.<br>
+            <i>Perawatan penuh makna.</i>
+        </h2>
+
+        <p>Perawatan sederhana untuk menemani harimu.</p>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" id="tentang-kami">
+
+    <div>
+        <a class="logo" href="beranda1.html">
+            DENARA COSMETICS
+        </a>
+
+        <p>Merawat kulit, merayakan versi terbaik dirimu.</p>
+    </div>
+
+    <div>
+        <b>JELAJAHI</b>
+        <a href="kategori1.html">Semua Produk</a>
+        <a href="profil1.html">Akun Saya</a>
+        <a href="pesanan1.html">Pesanan Saya</a>
+    </div>
+
+    <div>
+        <b>BUTUH BANTUAN?</b>
+        <span>hello@denaracosmetics.id</span>
+        <span>Senin–Sabtu, 09.00–17.00</span>
+    </div>
+
+    <small class="copyright">
+        © 2026 DENARA COSMETICS. DIBUAT DENGAN SEPENUH HATI.
+    </small>
+
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="app1.js"></script>
+<script src="kategori1.js"></script>
+
+</body>
+</html>

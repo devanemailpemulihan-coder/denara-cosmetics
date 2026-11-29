@@ -1,0 +1,869 @@
+
+/* =========================
+   NAVBAR - TETAP
+========================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 68px;
+    min-height: 68px;
+    padding: 10px 6%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee5da;
+    box-shadow: 0 3px 12px rgba(57,39,29,.08);
+}
+
+.site-header .logo {
+    color: #795b43;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.site-header .logo span {
+    font-size: 10px;
+    vertical-align: top;
+}
+
+.site-header .logo small {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.main-nav a {
+    color: #695342;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    color: #a87983;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #49372a;
+    text-decoration: none;
+}
+
+.nav-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.nav-icon b {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    min-width: 15px;
+    height: 15px;
+    padding: 0 3px;
+    border-radius: 50%;
+    background: #a87983;
+    color: white;
+    font-size: 9px;
+    display: grid;
+    place-items: center;
+}
+
+.overflow-wrapper {
+    position: relative;
+    z-index: 9999;
+}
+
+.overflow-button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: transparent;
+    color: #49372a;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.overflow-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+.overflow-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    padding: 8px;
+    box-sizing: border-box;
+    background: #fffdf9;
+    border: 1px solid #eee5da;
+    border-radius: 9px;
+    box-shadow: 0 8px 25px rgba(57,39,29,.12);
+}
+
+.overflow-menu.show {
+    display: block;
+}
+
+.overflow-menu a,
+.overflow-menu button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #49372a;
+    text-align: left;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.overflow-menu a:hover,
+.overflow-menu button:hover {
+    background: #f5eee7;
+    color: #a87983;
+}
+
+/* =========================
+   HALAMAN PESANAN
+========================= */
+
+.tracking-container {
+    width: min(1050px, 92%);
+    min-height: 65vh;
+    margin: 35px auto 55px;
+}
+
+.tracking-heading {
+    text-align: center;
+    margin-bottom: 23px;
+}
+
+.eyebrow {
+    color: #a87983;
+    letter-spacing: 2.5px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.tracking-heading h1 {
+    color: #49372c;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.tracking-heading h1 i {
+    color: #a87983;
+    font-weight: 400;
+}
+
+.tracking-heading p {
+    color: #89796d;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =========================
+   TAB STATUS
+========================= */
+
+.order-tabs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #eadfd5;
+    padding-bottom: 12px;
+}
+
+.order-tab {
+    border: 1px solid #e8dcd1;
+    background: #fffdf9;
+    color: #76665a;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.order-tab:hover,
+.order-tab.active {
+    background: #795b43;
+    color: white;
+    border-color: #795b43;
+}
+
+/* =========================
+   KARTU PESANAN
+========================= */
+
+.tracking-card {
+    background: #fffdfb;
+    border: 1px solid #eee5dc;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 16px rgba(70,48,32,.04);
+    transition: .2s ease;
+}
+
+.tracking-card:hover {
+    box-shadow: 0 7px 20px rgba(70,48,32,.08);
+    border-color: #dfcfc0;
+}
+
+.order-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #eee7df;
+    padding-bottom: 11px;
+}
+
+.order-top p {
+    color: #89796d;
+    font-size: 11px;
+    margin: 3px 0;
+}
+
+.order-number {
+    color: #49372c !important;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-label {
+    background: #f5e9e9;
+    color: #956b72;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* =========================
+   ANIMASI KURIR
+========================= */
+
+.truck-area {
+    background: #faf5ef;
+    border-radius: 10px;
+    padding: 13px 12px;
+    margin: 14px 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+.truck {
+    font-size: 38px;
+    display: inline-block;
+    transition: transform .5s ease;
+}
+
+.road {
+    height: 3px;
+    max-width: 420px;
+    background: #ddc9b9;
+    border-radius: 10px;
+    margin: 9px auto 0;
+}
+
+.truck-area > p {
+    color: #76665a;
+    font-size: 11px;
+    margin: 8px 0 0;
+}
+
+/* =========================
+   PROGRESS STATUS
+========================= */
+
+.progress-line {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin: 22px 0;
+    gap: 6px;
+}
+
+.progress-line::before {
+    content: "";
+    position: absolute;
+    top: 11px;
+    left: 12%;
+    right: 12%;
+    height: 2px;
+    background: #eadfd5;
+    z-index: 0;
+}
+
+.progress-step {
+    text-align: center;
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+.step-circle {
+    width: 23px;
+    height: 23px;
+    margin: 0 auto 7px;
+    border-radius: 50%;
+    background: #e8ddd3;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.progress-step.active .step-circle {
+    background: #a87983;
+}
+
+.progress-step p {
+    font-size: 10px;
+    color: #998b80;
+    margin: 0;
+}
+
+.progress-step.active p {
+    color: #956b72;
+    font-weight: 700;
+}
+
+/* =========================
+   DETAIL PESANAN
+========================= */
+
+.tracking-info {
+    border-top: 1px solid #eee7df;
+    padding-top: 14px;
+    margin-top: 15px;
+}
+
+.tracking-info h3 {
+    color: #49372c;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.tracking-info p {
+    margin: 6px 0;
+    color: #766b62;
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.tracking-info strong {
+    color: #49372c;
+}
+
+.proof-image {
+    display: block;
+    width: min(200px, 100%);
+    max-height: 220px;
+    object-fit: contain;
+    margin-top: 10px;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+}
+
+/* =========================
+   TOMBOL
+========================= */
+
+.tracking-button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    background: #795b43;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.tracking-button:hover {
+    background: #49372c;
+}
+
+/* =========================
+   PESANAN KOSONG
+========================= */
+
+.empty-order {
+    background: #fffdfb;
+    border: 1px solid #eee5dc;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.empty-order h2 {
+    color: #49372c;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.empty-order p {
+    color: #89796d;
+    font-size: 12px;
+}
+
+.empty-order a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 19px;
+    background: #795b43;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.profile-footer {
+    text-align: center;
+    padding: 20px 15px;
+    background: #49372c;
+    color: #f8eee5;
+    font-size: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px;
+        min-height: 62px;
+        padding: 8px 4%;
+    }
+
+    .site-header .logo {
+        font-size: 20px;
+    }
+
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 10px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .tracking-container {
+        width: 92%;
+        margin: 25px auto 40px;
+    }
+
+    .tracking-heading {
+        margin-bottom: 18px;
+    }
+
+    .tracking-heading h1 {
+        font-size: 27px;
+    }
+
+    .tracking-heading p {
+        font-size: 11px;
+    }
+
+    .order-tabs {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 11px;
+        margin-bottom: 14px;
+    }
+
+    .order-tab {
+        white-space: nowrap;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .tracking-card {
+        padding: 14px;
+        margin-bottom: 11px;
+    }
+
+    .order-top {
+        align-items: flex-start;
+    }
+
+    .status-label {
+        font-size: 9px;
+        padding: 6px 10px;
+    }
+
+    .progress-line {
+        margin: 18px 0;
+    }
+
+    .progress-step p {
+        font-size: 9px;
+    }
+
+    .truck {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 380px) {
+    .site-header .logo {
+        font-size: 17px;
+    }
+
+    .main-nav {
+        gap: 7px;
+    }
+
+    .main-nav a {
+        font-size: 9px;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .tracking-card {
+        padding: 12px;
+    }
+
+    .tracking-heading h1 {
+        font-size: 24px;
+    }
+
+    .progress-step p {
+        font-size: 8px;
+    }
+}
+
+/* NOTIFIKASI PESANAN DARI ADMIN */
+
+.order-notifications {
+    margin-bottom: 18px;
+}
+
+.order-notifications > h3 {
+    color: #49372c;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.order-notification {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 14px 16px;
+    margin-bottom: 9px;
+    background: #fff8f5;
+    border: 1px solid #ead9d5;
+    border-left: 4px solid #a87983;
+    border-radius: 8px;
+}
+
+.order-notification strong {
+    color: #795b43;
+    font-size: 12px;
+}
+
+.order-notification p {
+    color: #766b62;
+    font-size: 11px;
+    margin: 5px 0;
+}
+
+.order-notification small {
+    color: #a18468;
+    font-size: 10px;
+}
+
+.order-notification button {
+    border: none;
+    background: transparent;
+    color: #956b72;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* =====================================
+   NAVBAR PESANAN - SAMA DENGAN BERANDA
+===================================== */
+
+.site-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    width: 100% !important;
+    height: 68px !important;
+    min-height: 68px !important;
+    padding: 10px 6% !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: #fffdf9 !important;
+    border-bottom: 1px solid #eee5da !important;
+    box-shadow: 0 3px 12px rgba(57, 39, 29, 0.08) !important;
+}
+
+.site-header > .logo {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #795b43 !important;
+    font-family: Georgia, serif !important;
+    font-size: 17px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+}
+
+.site-header > .main-nav {
+    display: flex !important;
+    position: static !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 22px !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.site-header > .main-nav a {
+    display: inline-block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #695342 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+}
+
+.site-header > .main-nav a:hover,
+.site-header > .main-nav a.active {
+    color: #a47755 !important;
+}
+
+.site-header > .nav-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.site-header .nav-icon {
+    position: relative !important;
+    width: auto !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #49372a !important;
+    text-decoration: none !important;
+}
+
+.site-header .nav-icon svg {
+    display: block !important;
+    width: 19px !important;
+    height: 19px !important;
+}
+
+.site-header .nav-icon b {
+    position: absolute !important;
+    top: -9px !important;
+    right: -10px !important;
+    min-width: 15px !important;
+    height: 15px !important;
+    padding: 0 2px !important;
+    border-radius: 50% !important;
+    background: #795b43 !important;
+    color: white !important;
+    font-size: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.site-header .overflow-wrapper {
+    position: relative !important;
+    z-index: 9999 !important;
+    flex-shrink: 0 !important;
+}
+
+.site-header .overflow-button {
+    position: relative !important;
+    width: 30px !important;
+    height: 30px !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: transparent !important;
+    color: #49372a !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.site-header .overflow-button:hover {
+    background: #f2e9df !important;
+}
+
+.site-header .overflow-button svg {
+    width: 20px !important;
+    height: 20px !important;
+    pointer-events: none !important;
+}
+
+.site-header .overflow-menu {
+    position: absolute !important;
+    z-index: 10001 !important;
+    top: calc(100% + 10px) !important;
+    right: 0 !important;
+    width: 190px !important;
+    padding: 8px !important;
+    background: #fffdf9 !important;
+    border: 1px solid #eadfd2 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 10px 30px #39271d20 !important;
+    display: none !important;
+}
+
+.site-header .overflow-menu.show {
+    display: block !important;
+}
+
+.site-header .overflow-menu a,
+.site-header .overflow-menu button {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 12px !important;
+    border: none !important;
+    background: transparent !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    color: #49372a !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    cursor: pointer !important;
+}
+
+.site-header .overflow-menu a:hover,
+.site-header .overflow-menu button:hover {
+    background: #f5eee6 !important;
+}
+
+.site-header .overflow-menu button {
+    border-top: 1px solid #eee5da !important;
+    margin-top: 5px !important;
+    color: #a34c43 !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#tentang-kami {
+    scroll-margin-top: 85px;
+}
+
+@media (max-width: 768px) {
+    .site-header {
+        height: 62px !important;
+        min-height: 62px !important;
+        padding: 8px 4% !important;
+    }
+
+    .site-header > .logo {
+        font-size: 13px !important;
+        letter-spacing: 0 !important;
+    }
+
+    .site-header > .main-nav {
+        display: flex !important;
+        gap: 8px !important;
+    }
+
+    .site-header > .main-nav a {
+        font-size: 9px !important;
+    }
+
+    .site-header > .nav-actions {
+        gap: 10px !important;
+    }
+}

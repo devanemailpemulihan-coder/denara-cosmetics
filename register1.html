@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Denara Cosmetics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <div class="visual">
+        <img src="image.png" alt="Denara Cosmetics">
+
+        <div class="visual-text">
+            <span>DENARA COSMETICS</span>
+            <h1>Your beauty,<br>your confidence.</h1>
+            <p>Mulai perjalanan perawatan kulitmu bersama kami.</p>
+        </div>
+    </div>
+
+    <div class="form-area">
+        <div class="form-content">
+
+            <p class="brand-subtitle">COSMETICS & SKINCARE</p>
+
+            <div class="heading">
+                <p class="eyebrow">CREATE ACCOUNT</p>
+                <h2>Buat Akun Baru</h2>
+                <p>Daftar untuk menikmati pengalaman belanja yang lebih mudah.</p>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="field">
+                    <label>Nama Lengkap</label>
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label>Email</label>
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="nama@email.com"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Buat password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label>Konfirmasi Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Ulangi password"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Buat Akun</button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+            <p class="switch">
+                Sudah memiliki akun?
+                <a href="login1.html"><u>Login sekarang</u></a>
+            </p>
+
+            <p class="footer">
+                © 2026 Denara Cosmetics. All rights reserved.
+            </p>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="register1.js"></script>
+
+</body>
+</html>
